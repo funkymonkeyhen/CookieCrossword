@@ -231,6 +231,78 @@ assets/
 
 Keep the assets directory intact when hosting or moving the game.
 
+
+
+---
+
+## Fork the Project and Make Your Own Cookie Crossword
+
+Want to create your own version of Cookie Crossword? You can fork this repository on GitHub and customize it however you like!
+
+Forking creates your own copy of the project, allowing you to develop your own version without changing the original repository.
+
+### 1. Fork the Repository
+
+1. Open the Cookie Crossword GitHub repository.
+2. Click the **Fork** button in the top-right corner.
+3. Choose your GitHub account.
+4. Give your fork a name.
+5. Click **Create fork**.
+
+You now have your own copy of Cookie Crossword!
+
+### 2. Customize Your Game
+
+You can modify your fork to create a completely different experience.
+
+Some ideas include:
+
+- Change the game title and branding.
+- Replace cookie graphics with your own artwork.
+- Add new backgrounds, themes, and animations.
+- Create your own levels and word puzzles.
+- Add new game modes.
+- Customize sounds and music.
+- Change colors, fonts, and interface layouts.
+- Add new features and gameplay mechanics.
+- Modify the progression and reward systems.
+
+### 3. Edit the Source Code
+
+Clone your fork to your computer:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+```
+
+Open the project folder in your preferred code editor.
+
+You can then edit the HTML, CSS, JavaScript, and assets to build your own version.
+
+### 4. Publish Your Version
+
+Once you've finished customizing your game, you can publish it using GitHub Pages.
+
+1. Push your changes to your GitHub repository.
+2. Open **Settings → Pages**.
+3. Select your main branch and root directory.
+4. Save your settings.
+5. Wait for GitHub Pages to publish your game.
+
+Your customized game will be available at:
+
+`https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`
+
+### 5. Share Your Creation
+
+Share your customized Cookie Crossword game with friends, family, or the community!
+
+You can also continue developing your fork independently and add features whenever you want.
+
+**The possibilities are yours to explore!**
+
+
+
 ---
 
 ## Credits
