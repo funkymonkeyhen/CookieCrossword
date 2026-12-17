@@ -9,6 +9,11 @@
   <br>
   Connect letters, discover words, and complete crossword-style puzzles.
 </p>
+<p align="center">
+  <a href="https://funkymonkeyhen.github.io/CookieCrossword/" target="_blank" style="display: inline-block; padding: 14px 32px; background-color: #e69b32; color: white; font-size: 20px; font-weight: bold; text-decoration: none; border-radius: 12px;">
+    ▶ PLAY COOKIE CROSSWORD
+  </a>
+</p>
 
 ---
 
